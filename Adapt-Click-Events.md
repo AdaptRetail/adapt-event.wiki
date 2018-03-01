@@ -100,3 +100,11 @@ class Plugin {
 
 }
 ```
+
+You can include our default plugin to add adapt google analytics to your url automaticly when navigating to urls.
+
+```
+import {AdaptGoogleAnalythics} from '@adapt-retail/adapt-event';
+
+AdaptEvent.addPlugin( new AdaptGoogleAnalythics );
+```
