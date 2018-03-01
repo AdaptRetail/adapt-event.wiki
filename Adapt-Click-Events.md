@@ -71,6 +71,12 @@ document.querySelector( '.logo' )
 // }
 ```
 
+To make it easier for you to navigate we also included the navigate function to the AdaptEvent.
+Which works as expected.
+```
+AdaptEvent.navigate( 'https://adaptretail.com' );
+```
+
 #### Manipulate the url
 It is also possible to manipulate the behaviour of the plugin on other plugins.
 We loop through each plugin added in `AdaptEvent` and runs the functions.
@@ -100,7 +106,7 @@ class Plugin {
 
 }
 ```
-
+##### Plugin for adding google analytics to your urls
 You can include our default plugin to add adapt google analytics to your url automaticly when navigating to urls.
 
 ```
