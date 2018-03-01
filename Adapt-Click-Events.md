@@ -72,9 +72,15 @@ document.querySelector( '.logo' )
 ```
 
 To make it easier for you to navigate we also included the navigate function to the AdaptEvent.
-Which works as expected.
 ```
 AdaptEvent.navigate( 'https://adaptretail.com' );
+
+// Triggers the following event
+// {
+//     name: 'navigate-to',
+//     description: 'https://adaptretail.com',
+//     event: null
+// }
 ```
 
 #### Manipulate the url
